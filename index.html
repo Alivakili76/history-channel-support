@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Support our independent history stories and documentaries with a direct USDT donation.">
+  <title>Support Our History Channel</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#131e30;--panel2:#1a2940;--line:#2b3b55;--text:#f4f1e9;--muted:#aab6c8;--gold:#d8b46a;--gold2:#f0d79f;--green:#73d6ad;--blue:#8ebeff}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#263650 0%,#101a2b 38%,var(--bg) 72%);font-family:Georgia,"Times New Roman",serif;color:var(--text);padding:34px 16px}
+    .wrap{width:min(100%,760px);margin:0 auto}
+    header{text-align:center;padding:18px 10px 24px}
+    .eyebrow{font:600 11px/1.5 system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+    h1{font-size:clamp(30px,6vw,48px);line-height:1.08;letter-spacing:.015em;margin:0 auto 12px;font-weight:600}
+    .intro{font:15px/1.7 system-ui,sans-serif;color:var(--muted);max-width:560px;margin:0 auto}
+    .ornament{display:flex;align-items:center;gap:12px;justify-content:center;margin:22px auto 0;color:var(--gold)}
+    .ornament:before,.ornament:after{content:"";height:1px;width:62px;background:linear-gradient(90deg,transparent,var(--gold))}.ornament:after{transform:rotate(180deg)}
+    .panel{background:linear-gradient(150deg,rgba(27,42,64,.96),rgba(17,28,44,.98));border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 55px rgba(0,0,0,.28);overflow:hidden}
+    .panel-top{padding:21px 23px 15px;border-bottom:1px solid var(--line)}
+    .panel-top h2{font-size:23px;margin:0 0 7px;font-weight:600}
+    .panel-top p{font:13px/1.6 system-ui,sans-serif;color:var(--muted);margin:0}
+    .method{padding:22px 23px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:145px 1fr;gap:22px;align-items:center}
+    .method:last-of-type{border-bottom:0}
+    .qrbox{background:#fff;border-radius:13px;padding:10px;width:145px;aspect-ratio:1;display:grid;place-items:center}
+    .qrbox img{display:block;width:100%;height:100%;object-fit:contain}
+    .chain{font:700 11px/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);margin:0 0 9px}
+    h3{margin:0 0 8px;font-size:23px}
+    .network{display:inline-block;font:600 11px/1 system-ui,sans-serif;padding:6px 9px;border-radius:999px;border:1px solid #44604f;color:var(--green);background:rgba(60,130,96,.12);margin-bottom:12px}
+    .network.ton{color:var(--blue);border-color:#405c82;background:rgba(65,115,180,.12)}
+    .help{font:12px/1.6 system-ui,sans-serif;color:var(--muted);margin:0 0 11px}
+    .address{font:12px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;word-break:break-word;background:#0b1423;border:1px solid #30415b;border-radius:10px;padding:11px 12px;color:#e5e9f1;user-select:all}
+    .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:11px}
+    button{appearance:none;border:0;border-radius:10px;padding:11px 15px;font:700 12px/1 system-ui,sans-serif;cursor:pointer;background:var(--gold);color:#182030;transition:transform .15s,filter .15s}
+    button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+    button.secondary{background:#25364f;border:1px solid #405571;color:var(--text)}
+    .notice{margin:17px 0 0;padding:16px 18px;border:1px solid #705f3e;border-radius:13px;background:rgba(116,91,42,.13);font:12px/1.7 system-ui,sans-serif;color:#e8d9b8}
+    .notice strong{color:var(--gold2)}
+    footer{text-align:center;padding:23px 12px 8px;color:var(--muted);font:12px/1.8 system-ui,sans-serif}
+    .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,18px);opacity:0;pointer-events:none;background:#edf5ee;color:#153425;padding:11px 16px;border-radius:999px;font:700 12px system-ui,sans-serif;box-shadow:0 8px 26px #0005;transition:.2s}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:560px){body{padding:20px 12px}.method{grid-template-columns:1fr;gap:15px;padding:19px}.qrbox{width:min(170px,60vw);margin:0 auto}.details{text-align:center}.actions{justify-content:center}.address{text-align:left}.panel-top{padding:19px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">Independent History & Storytelling</p>
+      <h1>Support Our History Channel</h1>
+      <p class="intro">Your support helps us research, write, and create more fascinating history stories and documentaries. Thank you for being part of the journey.</p>
+      <div class="ornament" aria-hidden="true">✦</div>
+    </header>
+
+    <section class="panel" aria-labelledby="donate-title">
+      <div class="panel-top">
+        <h2 id="donate-title">Choose your donation network</h2>
+        <p>Send USDT only on the exact network shown below. The two networks use different wallet addresses.</p>
+      </div>
+
+      <article class="method">
+        <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATgAAAE4CAIAAABAHXg9AAAFjElEQVR42u3dwY3jRhCGUctgAnt0Bs4/ms3AR4fAPXiOFrANVLH+Gr13HlAURx+aQKHJ133ffwDZ/nQJQKiAUEGogFABoYJQAaECQgWhAkIFoQJCBYQKQgWECggVhAoIFRAqCBUQKggVSHFVHejHX3+v+ML//vPz6PzT/v70e53+v06Pk3b8Lb83Kyq49QWECggVhAoIFYQKRLu6P6BqjnSqas52epyq+WHVXPT0+Gnn3/25ab83Kyq49QWECkIFhAoIFYQKRLimPrhq7tQ9N6vaL1o1J6za19o9Z+6e037X35sVFdz6AkIFoQJCBYQKQgUiXC7Bf6rmpafH7z7O1L5WrKggVECogFBBqIBQAaHCYuaoX7rnpd3PfZ3a15q279SKCggVECoIFRAqCNUlAKECBcbmqGnztO754dT16Z7fVj3fuPs6bJ/fWlFBqIBQQaiAUAGhglCBR7XPUbvneN3nObU/c+rvT6Wdz5bfmxUVhAoIFRAqCBUQKggViFY2R92+32/q+bRT+1ennj/s92ZFBaECQgWECkIFhAoIFRZ43fddcqCqeWPaHK/7/Kvmmd1z3bT/49T7YLvP04oKbn0BoYJQAaECQgWhAhHWPNd3y/tCu9/nmfb826nnD0/N26f28VpRwa0vIFQQKiBUQKggVOBR15YT7Z7XdX/uO1XH+a7PB07bBzs1v7WigltfQKggVECogFBBqMCj4uaoU3POd3+f9tzd0+NPzZPTnjM8dZ2tqODWFxAqIFQQKiBUQKiwUtn7Ubtt2Y96epzttryndMv1saKCW19AqCBUQKiAUEGoQISyOeqW945uOc/u77V9/rzlec7mqODWFxAqIFQQKiBUQKiwUtwctWpOtWXfY9r5Tz2PN+35vVZUQKggVECogFBBqIBQ4aO1vx817T2Wp3+fNr/tnjduP/7p5275/VtRwa0vIFQQKiBUQKggVOBRZXPUtH2DU/O6qnnp9veOdn/up+1ftaKCUAGhglABoQJCBaECj7rSTmjL83u756JVn3t6PlP7Nqu+b9r5W1HBrS8gVECoIFRAqIBQYaX2OWrVvDHtfZtTx5+Str936ntN/V+sqODWFxAqCBUQKiBUECrwqNd931EnlDaf3D7XPZW277f7enafpxUV3PoCQgWECkIFhAoIFVYq24+6ff/k1Hs70+ax3d+3Svf7Y62ogFBBqIBQAaGCUAGhwkdrf67vln2kU597en0897j2/9V9nKrva0UFt76AUEGogFABoYJQgUdd27/A1Fzx3d+nvW9zy/y26nNPj2NFBYQKQgWECggVhAoIFfgfcXPUqX2A3XPFKt37bKeuQ9p8u+p3YkUFt76AUAGhglABoQJChZVe932XHCjtOahT88yp8+k+zy3/lzSe6wtufQGhAkIFoQJCBYQKK5XNUbdLe59n2vzz9HOrTL2vdep6WlHBrS8gVBAqIFRAqCBUIELZc3237DOcmoNNvUe06v/17vjb3/t6+n2n5qtWVHDrCwgVhAoIFRAqCBV4VPtzfb/r3PLUln2P3fPbqd9P2nOnrajg1hcQKiBUECogVBAqEO2a+uAtc63uuWv3fDVtX+jp+aTNt6uugxUV3PoCQgWECkIFhApCBaJdLsFn6n7/6pb3vqbNda2o4NYXECoIFRAqIFQQKhDBHPXL1HN3q+ZyaXPO7usw9b5Zc1RAqCBUQKggVECogFDhI4zNUafeM1ll6r2mU89DnpobT80zp+alVlRw6wsIFYQKCBUQKggViNA+R02bR52eZ9r88PT4U/tOp95b223qc62o4NYXECoIFRAqIFQQKvCo133frgJYUQGhglABoQJCBaECQgWECkIFhApCBYQKCBWECggVECoIFRAqCBUQKiBUECogVOD3/AJ0O9nhsojbpwAAAABJRU5ErkJggg==" alt="QR code for the USDT TON receiving address"></div>
+        <div class="details">
+          <p class="chain">Option 01</p>
+          <h3>USDT</h3>
+          <span class="network ton">TON Network</span>
+          <p class="help">Use this address only when sending USDT on the TON network.</p>
+          <div class="address" id="ton-address">UQBbVcvV1G3Wnk28pZz5iiK4smD7uJr62BABTSI-eTVXy_wK</div>
+          <div class="actions">
+            <button type="button" onclick="copyAddress('ton-address')">Copy TON address</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="method">
+        <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARgAAAEYCAIAAAAI7H7bAAAEmElEQVR42u3dwY3UQBCG0R00CXAkA/KPhgw4EoK57NWsWlTpr26/d155PGY+tUWp7dd1XR/A//nmEoCQQEggJEBIICQQEggJEBIICYQEQgKEBEICIYGQACGBkEBIICRASCAkEBI817vqQN9//NziC//5/av1e90d/+44u5/P034PViRwawdCAiEBQgIhgZDgQd7dH1D1//SrVucYq3OVu7+vOs7q9aw6H78HKxK4tQMhgZAAIYGQQEjAp3fqg6v+Xz81l+iW2te0+5wndf5WJBASCAmEBAgJhARCggO9XYJ/S+0vWv37XZ53Z0UChARCAiGBkAAhgZBgG+ZIn7r380x7PxJWJBASCAkQEggJhARCAr4QmyPtMt/Y5XlrVfOr1D6l3eddViQQEggJhAQICYQEQoIDtc+RquYwqfOseo5c9/6l1P6oU38PViQQEggJhAQICYQEQgI+Xtd1uQof8/Ydpc7H+5GsSCAkEBIICRASCAmEBHwqmyNNmz907y/qPk7qOqweZ9Uun2tFArd2ICQQEiAkEBIICci9Hyk151m1epzU/p/Ucaqe77d6Pac9H8+KBEICIYGQACGBkEBIcKCyOVLqPTxVnzttftX9uVX/LtOe42dFAiGBkAAhgZBASICQoMx72glV7YeZNl9aNW0fzrTrPO29T1YkEBIICYQECAmEBEKCA5XNkaqeb1a1H6b7eWvd36vq+06bt6R+b1YkcGsHQgKEBEICIYGQgGWv67oiH1w1B0jNN7r351Rdt2lzpN3P34oEQgIhgZAAIYGQQEjwIGVzpGlzoWlznlO/V5XU+7WsSCAkEBIgJBASCAmEBNxqfz9S6v/7q56Pd2fafCM1X3ra97UigVs7EBIICRASCAmEBA9y7HPtdp/zdB9nmmlzISsSCAmEBEIChARCAiEBdfuRUnOhacdJve9o2lwu9Rw8KxK4tQMhAUICIYGQACFBmXHvR7rTvW+nap7Tbdq8LvW50/ZxWZFASCAkEBIgJBASCAkOFHs/UtW8Yto+mdXzXL1uVX+fmrOlrn/33M+KBEICIYGQACGBkEBIcKD3Lifa/f6c1Pt5quYtq+fTPVd52vuvrEggJBASCAkQEggJhAQHKpsjde+f6T6fKru8F6h7zlN1Prs8n9CKBEICIYGQACGBkEBIcKCyOVLqeWWrVvfnpJ6bt8s+nNXfQ/d+LfuRwK0dCAkQEggJhAQICcrE3o/ULTXPqboO3c/Zqzqf1L979/W0IoFbOxASCAkQEggJhATk3o807blqVZ9b9V6j7uu2y/mkfldWJBASCAmEBAgJhARCAnJzpF107/NJnf+d7v1XqX1W3fMlKxIICYQEQgKEBEICIcGBzJGK7f68u6rzrLpu055fZ0UCIYGQQEiAkEBIICR4kNgcadq+nVXdc4/u80nNW1LvZfJ+JHBrB0IChARCAiGBkIBlr+u6Sg407T05d1JzhtTxp12HKtPO04oEQgIhgZAAIYGQQEhwoLI5EliRACGBkEBIgJBASCAkEBIgJBASCAmEBAgJhARCAiEBQgIhgZBASICQQEggJHikvwHtXtsy7HEsAAAAAElFTkSuQmCC" alt="QR code for the USDT TRON TRC20 receiving address"></div>
+        <div class="details">
+          <p class="chain">Option 02</p>
+          <h3>USDT</h3>
+          <span class="network">TRON · TRC20</span>
+          <p class="help">Use this address only when sending USDT on the TRON (TRC20) network.</p>
+          <div class="address" id="tron-address">TDR2Abn4juKxVJaYb4A4s8nwp6LAnzdRBj</div>
+          <div class="actions">
+            <button type="button" onclick="copyAddress('tron-address')">Copy TRC20 address</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <aside class="notice"><strong>Important:</strong> Before confirming a transfer, check that the token is USDT and the network matches your selection. Sending funds on the wrong network may result in permanent loss. Blockchain transfers are generally irreversible. Network fees may apply.</aside>
+    <footer>Thank you for supporting independent content creation.<br>Donations are voluntary and go directly to the wallet addresses displayed above.</footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite">Address copied</div>
+  <script>
+    async function copyAddress(id){
+      const value=document.getElementById(id).textContent.trim();
+      try{
+        if(navigator.clipboard && window.isSecureContext){await navigator.clipboard.writeText(value);}
+        else{
+          const box=document.createElement('textarea');box.value=value;box.style.position='fixed';box.style.opacity='0';document.body.appendChild(box);box.select();
+          const ok=document.execCommand('copy');document.body.removeChild(box);if(!ok)throw new Error('Copy failed');
+        }
+        const toast=document.getElementById('toast');toast.textContent='Address copied';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800);
+      }catch(e){window.prompt('Copy this wallet address:',value);}
+    }
+  </script>
+</body>
+</html>
